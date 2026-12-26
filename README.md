@@ -43,8 +43,8 @@
 <details>
 <summary><b>📄 Research</b> (click)</summary>
 
-* **Domain-Adaptive Super-Resolution for UAV-Based Structural Crack Quantification** · 2nd author · Under revision
-   * ArUco 정합으로 근거리·원거리 UAV 촬영 쌍 구축, 현장 열화 추정 기반 균열 특화 SR → 균열 폭 측정 정확도 개선
+* **Domain-adaptive super-resolution for structural crack width measurement from unmanned aerial images** · 3rd author · Accepted (Developments in the Built Environment, 2026)
+   * AprilTag 정합으로 근거리·원거리 UAV 촬영 쌍 구축, 현장 열화 추정 기반 균열 특화 SR → 균열 폭 측정 정확도 개선
 * **영상 기반 콘크리트 균열 성장 예보 (점검 주기 결정)** · 1st author · In preparation (Automation in Construction)
    * 점검 사진 두 장으로 균열 성장 위치를 예보하고 점검 주기를 단축·유지·연장으로 결정
 
